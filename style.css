@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fdf0f5, #e8f6ff);
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Pages */
+
+.page {
+  display: none;
+  height: 100vh;
+  padding-top: 100px;
+}
+
+.active {
+  display: block;
+}
+
+.title {
+  font-size: 40px;
+  color: #7a5c61;
+}
+
+.subtitle {
+  font-size: 28px;
+  color: #6b7a8f;
+}
+
+/* Buttons */
+
+.btn {
+  padding: 12px 26px;
+  margin: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  background: #ffd6e7;
+  color: #5c4b51;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #ffc2da;
+}
+
+/* Popup letter */
+
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: #fffafc;
+  padding: 30px;
+  width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  animation: pop 0.3s ease;
+}
+
+.popup-content h3 {
+  margin-bottom: 10px;
+  color: #7a5c61;
+}
+
+.popup-content p {
+  color: #555;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Final page */
+
+.final-text {
+  font-size: 50px;
+  color: #7a5c61;
+  margin-top: 140px;
+}
+
+/* Cute balloons */
+
+.balloon-container {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.balloon {
+  position: absolute;
+  bottom: -100px;
+  font-size: 32px;
+  animation: float 7s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-120vh);
+  }
+}
+
